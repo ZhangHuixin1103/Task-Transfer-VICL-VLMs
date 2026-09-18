@@ -22,6 +22,10 @@ This repository contains the official implementation of **T2T-VICL**, a collabor
 
 The core idea is to translate mismatched visual demonstrations into **implicit textual guidance**. A large teacher VLM first describes the relationship between two low-level vision tasks without explicitly naming the tasks. A smaller Qwen-VL student is then fine-tuned to generate such content-dependent prompts from three images: Task A input, Task A output, and Task B input. The generated prompt guides a frozen image-editing VLM, and multiple candidates are evaluated with PSNR, SSIM, and VIEScore.
 
+## Highlight💡
+
+VLMs helps push the boundaries of cross-task reasoning.
+
 ## Method Overview
 
 T2T-VICL has three main stages:
