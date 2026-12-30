@@ -1,5 +1,10 @@
 <h1 style = "text-align:center;">T2T-VICL: Cross-Task Visual In-Context Learning via Implicit Text-Driven VLMs</h1>
 
+<p align="center">
+  Shao-Jun Xia<sup>*†</sup> &nbsp;&nbsp; Huixin Zhang<sup>*</sup> &nbsp;&nbsp; Zhengzhong Tu<sup>†</sup><br>
+  <sup>*</sup> Equal contribution &nbsp;·&nbsp; <sup>†</sup> Corresponding authors
+</p>
+
 <div align="center">
 <img width="720" alt="T2T-VICL framework" src="docs/assets/framework.png" />
 </div>
